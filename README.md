@@ -19,11 +19,11 @@ medipass/
 Para usar la app (localhost / localhost:80)
 
 ```sh
-$ docker compose up --build
+docker compose up --build
 ```
 
 Para limpiar
 
 ```sh
-$ docker compose down --rmi all --volumes --remove-orphans
+docker compose down --rmi all --volumes --remove-orphans
 ```
