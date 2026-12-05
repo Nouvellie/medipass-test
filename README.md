@@ -14,7 +14,7 @@ medipass/
 ├── docker-compose.yml  # Orquestación opcional en contenedores CPU
 ├── ai_interactions.md  # Registro de apoyo con herramientas de IA
 └── README.md
-
+```
 
 Para usar la app (localhost / localhost:80)
 
