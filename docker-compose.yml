@@ -1,0 +1,25 @@
+services:
+  backend:
+    build:
+      context: ./backend
+    container_name: medipass-backend
+    ports:
+      # Se mantiene expuesto el 8000 por si se desea probar directamente con Postman
+      - "8000:8000"
+    volumes:
+      # Mantiene sincronizado el archivo licencias.json con el host
+      - ./backend/data:/app/data
+    environment:
+      - DJANGO_SECRET_KEY=docker-secret-key-medipass-2026
+      - JWT_SECRET=docker-jwt-secret-medipass-2026
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        VITE_API_URL: /api
+    container_name: medipass-frontend
+    ports:
+      - "80:80"
+    depends_on:
+      - backend

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "b7c1e2a4-5f3d-4c8a-9e21-0a6d4f1b9c33",
+    "folio": "LME-2026-000001",
+    "fechaEmision": "2026-12-01T14:35:00Z",
+    "medicoId": 2,
+    "paciente": {
+      "rut": "12.345.678-5",
+      "nombres": "María José",
+      "apellidos": "Pérez Soto",
+      "fechaNacimiento": "1988-04-12",
+      "email": "maria.perez@correo.cl"
+    },
+    "licencia": {
+      "tipo": "Enfermedad o accidente común",
+      "fechaInicioReposo": "2026-12-01",
+      "diasReposo": 5,
+      "diagnostico": "Cuadro gripal agudo",
+      "reposo": "Total"
+    }
+  },
+  {
+    "id": "9a4f8d12-3c7b-4e19-b850-2d9e1a7c4f01",
+    "folio": "LME-2026-000002",
+    "fechaEmision": "2026-12-03T10:15:00Z",
+    "medicoId": 3,
+    "paciente": {
+      "rut": "18.765.432-7",
+      "nombres": "Sebastián Ignacio",
+      "apellidos": "Muñoz Castro",
+      "fechaNacimiento": "1994-09-23",
+      "email": "sebastian.munoz@correo.cl"
+    },
+    "licencia": {
+      "tipo": "Accidente del trabajo o del trayecto",
+      "fechaInicioReposo": "2026-12-03",
+      "diasReposo": 10,
+      "diagnostico": "Esguince de tobillo derecho grado II",
+      "reposo": "Total"
+    }
+  }
+]
