@@ -25,5 +25,5 @@ docker compose up --build
 Para limpiar
 
 ```sh
-docker compose down --rmi all --volumes --remove-orphans
+docker ps -aq | xargs -r docker rm -f && docker system prune -a --volumes -f && docker builder prune -a -f
 ```
